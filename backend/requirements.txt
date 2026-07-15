@@ -1,0 +1,39 @@
+# ── PodSearch AI — Zero-Cost Dependencies ──
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.18
+python-dotenv==1.0.1
+pydantic==2.11.1
+httpx==0.28.1
+aiofiles==24.1.0
+
+# LangGraph Pipeline
+langgraph==0.4.1
+langchain-core==0.3.51
+
+# Groq Cloud API (Free Tier)
+groq==0.25.0
+
+# DuckDuckGo Search (Free, no API key)
+duckduckgo_search==7.5.3
+
+# Edge TTS (Free Microsoft Edge backend)
+edge-tts==6.1.12
+
+# Local Vision via Ollama (moondream)
+ollama==0.4.8
+
+# File validation
+python-magic-bin==0.4.14
+
+# Retry / Rate-limit tolerance
+tenacity==9.0.0
+
+# PDF parsing
+PyMuPDF==1.25.3
+
+# Streamlit Frontend
+streamlit==1.45.1
+
+# Observability
+langsmith==0.3.42

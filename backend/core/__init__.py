@@ -1,0 +1,1 @@
+# PodSearch AI — Core package
